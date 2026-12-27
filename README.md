@@ -18,6 +18,8 @@ $ cat fichier | ./target/release/degonfle -9 > fichier.gz
 
 Same options as gzip (`-d -c -f -v -1 … -9`, which can be grouped: `-dc`), except that the original file is never deleted.
 
+**Download:** [latest release](https://github.com/glime32/degonfle/releases/latest), built for Linux x86-64.
+
 ## Against the real gzip
 
 7.7 MB of text (random French words), on a laptop:

@@ -18,6 +18,8 @@ $ cat fichier | ./target/release/degonfle -9 > fichier.gz
 
 Mêmes options que gzip (`-d -c -f -v -1 … -9`, groupables : `-dc`), sauf que le fichier d'origine n'est jamais supprimé.
 
+**Télécharger :** [dernière version](https://github.com/glime32/degonfle/releases/latest), déjà compilé pour Linux x86-64.
+
 ## Contre le vrai gzip
 
 7,7 Mo de texte (des mots français au hasard), sur un portable :
