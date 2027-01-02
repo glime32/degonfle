@@ -1,0 +1,21 @@
+{
+    "version": "0.1.1",
+    "description": "Gzip compressor and decompressor written from scratch",
+    "homepage": "https://github.com/glime32/degonfle",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/glime32/degonfle/releases/download/v0.1.1/degonfle-0.1.1-windows-x86_64.zip",
+            "hash": "@WIN_SHA256@"
+        }
+    },
+    "bin": "degonfle.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/glime32/degonfle/releases/download/v$version/degonfle-$version-windows-x86_64.zip"
+            }
+        }
+    }
+}

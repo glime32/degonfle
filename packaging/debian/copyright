@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Source: https://github.com/glime32/degonfle
+
+Files: *
+Copyright: 2026 glime32
+License: Expat
+ Released under the MIT License. The full text is in the file LICENSE of the source.

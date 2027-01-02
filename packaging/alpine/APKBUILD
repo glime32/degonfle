@@ -1,0 +1,32 @@
+# Maintainer: glime32 <205535516+glime32@users.noreply.github.com>
+pkgname=degonfle
+pkgver=0.1.1
+pkgrel=0
+pkgdesc="Gzip compressor and decompressor written from scratch"
+url="https://github.com/glime32/degonfle"
+arch="all"
+license="MIT"
+makedepends="cargo cargo-auditable"
+source="$pkgname-$pkgver.tar.gz::https://github.com/glime32/degonfle/archive/refs/tags/v$pkgver.tar.gz"
+
+prepare() {
+	default_prepare
+	cargo fetch --target="$CTARGET" --locked
+}
+
+build() {
+	cargo auditable build --release --frozen
+}
+
+check() {
+	cargo test --frozen
+}
+
+package() {
+	install -Dm755 target/release/degonfle "$pkgdir"/usr/bin/degonfle
+	install -Dm644 LICENSE "$pkgdir"/usr/share/licenses/$pkgname/LICENSE
+}
+
+sha512sums="
+@SRC_SHA512@  degonfle-0.1.1.tar.gz
+"

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>degonfle</id>
+    <version>0.1.1</version>
+    <title>degonfle</title>
+    <authors>glime32</authors>
+    <projectUrl>https://github.com/glime32/degonfle</projectUrl>
+    <projectSourceUrl>https://github.com/glime32/degonfle</projectSourceUrl>
+    <licenseUrl>https://github.com/glime32/degonfle/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Gzip compressor and decompressor written from scratch</summary>
+    <description>Compresses and decompresses gzip files. Its files open with gzip, and the other way round.</description>
+    <tags>gzip compression cli</tags>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

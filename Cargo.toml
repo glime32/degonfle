@@ -1,7 +1,11 @@
 [package]
 name = "degonfle"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
+rust-version = "1.88"
+description = "A gzip compressor and decompressor written from scratch"
+license = "MIT"
+repository = "https://github.com/glime32/degonfle"
 
 [profile.release]
 panic = "abort"

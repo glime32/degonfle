@@ -1,0 +1,27 @@
+name: degonfle
+base: core24
+version: "0.1.1"
+summary: A gzip compressor and decompressor written from scratch
+description: |
+  Compresses and decompresses gzip files. Its files open with gzip, and the other way round.
+license: MIT
+website: https://github.com/glime32/degonfle
+source-code: https://github.com/glime32/degonfle
+issues: https://github.com/glime32/degonfle/issues
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+  arm64:
+
+apps:
+  degonfle:
+    command: bin/degonfle
+    plugs: [home, removable-media]
+
+parts:
+  degonfle:
+    plugin: rust
+    source: https://github.com/glime32/degonfle.git
+    source-tag: v0.1.1

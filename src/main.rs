@@ -81,6 +81,10 @@ fn main() {
                 print!("{AIDE}");
                 return;
             }
+            "-V" | "--version" => {
+                println!("degonfle {}", env!("CARGO_PKG_VERSION"));
+                return;
+            }
             "--decompresser" => opt.decompress = true,
             "-" => files.push(a),
             // options groupées à la gzip : -dc, -9v...

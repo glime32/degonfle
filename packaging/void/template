@@ -1,0 +1,15 @@
+# Template file for 'degonfle'
+pkgname=degonfle
+version=0.1.1
+revision=1
+build_style=cargo
+short_desc="Gzip compressor and decompressor written from scratch"
+maintainer="glime32 <205535516+glime32@users.noreply.github.com>"
+license="MIT"
+homepage="https://github.com/glime32/degonfle"
+distfiles="https://github.com/glime32/degonfle/archive/refs/tags/v${version}.tar.gz"
+checksum=@SRC_SHA256@
+
+post_install() {
+	vlicense LICENSE
+}

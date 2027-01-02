@@ -18,7 +18,7 @@ $ cat fichier | ./target/release/degonfle -9 > fichier.gz
 
 Same options as gzip (`-d -c -f -v -1 … -9`, which can be grouped: `-dc`), except that the original file is never deleted.
 
-**Download:** [latest release](https://github.com/glime32/degonfle/releases/latest), built for Linux x86-64.
+**Download:** [latest release](https://github.com/glime32/degonfle/releases/latest), built for Linux (x86-64, ARM64) and Windows (x86-64).
 
 ## Against the real gzip
 

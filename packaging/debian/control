@@ -1,0 +1,15 @@
+Source: degonfle
+Section: utils
+Priority: optional
+Maintainer: glime32 <205535516+glime32@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), cargo-1.91, rustc-1.91
+Standards-Version: 4.6.2
+Homepage: https://github.com/glime32/degonfle
+Rules-Requires-Root: no
+
+Package: degonfle
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: gzip compressor and decompressor written from scratch
+ Compresses and decompresses gzip files. Its files open with gzip, and the
+ other way round.

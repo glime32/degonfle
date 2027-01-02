@@ -1,0 +1,16 @@
+PackageIdentifier: glime32.degonfle
+PackageVersion: 0.1.1
+PackageLocale: en-US
+Publisher: glime32
+PublisherUrl: https://github.com/glime32
+PackageName: degonfle
+PackageUrl: https://github.com/glime32/degonfle
+License: MIT
+LicenseUrl: https://github.com/glime32/degonfle/blob/main/LICENSE
+ShortDescription: Gzip compressor and decompressor written from scratch
+Tags:
+  - gzip
+  - compression
+  - cli
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0
