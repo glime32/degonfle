@@ -9,7 +9,7 @@ license=('MIT')
 depends=('gcc-libs' 'glibc')
 makedepends=('cargo')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('@SRC_SHA256@')
+sha256sums=('9e662387dfa1becf3d42fe63e4207c5a58a212b052149e97791df029e08d26d2')
 options=('!lto')
 
 prepare() {

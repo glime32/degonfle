@@ -28,5 +28,5 @@ package() {
 }
 
 sha512sums="
-@SRC_SHA512@  degonfle-0.1.1.tar.gz
+2e9deb347b9108e1e73f577a9dcac02fb1cfe2e0a80083b4d7143b248fd8936b249043b15b8dcc7f6f080a6282812ad69dde1c8cac3d72d8c86af29b8c689d8a  degonfle-0.1.1.tar.gz
 "

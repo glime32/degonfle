@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/glime32/degonfle/releases/download/v0.1.1/degonfle-0.1.1-windows-x86_64.zip",
-            "hash": "@WIN_SHA256@"
+            "hash": "cf8fc85286c94d5551d1d1ec454a3a6a0c33e810f6496d9a4d55a668046bb13a"
         }
     },
     "bin": "degonfle.exe",
